@@ -1,5 +1,5 @@
 [Adblock Plus 2.0]
-! Title: Fanboy's Anti-thirdparty Fonts
+! Title: Fanboy's Anti-thirdparty Fonts (Automated Build)
 ! Expires: 9 days
 ! License: https://creativecommons.org/licenses/by/3.0/
 ! Please report any unblocked content or problems by email or in our forums
