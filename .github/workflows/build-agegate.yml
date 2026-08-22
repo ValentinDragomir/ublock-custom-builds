@@ -1,0 +1,51 @@
+name: Build Agegate List
+
+# Run automatically every day at 02:00 UTC, and allow manual triggers
+on:
+  schedule:
+    - cron: '0 2 * * *'
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Fetch and compile list
+        run: |
+          BASE_URL="https://raw.githubusercontent.com/easylist/easylist/master/fanboy-addon"
+          OUTPUT="fanboy-agegate-custom.txt"
+
+          echo "[Adblock Plus 2.0]" > "$OUTPUT"
+          echo "! Title: Fanboy's Agegate List (Automated Build)" >> "$OUTPUT"
+          echo "! Last modified: $(date -u +'%d %b %Y %H:%M %Z')" >> "$OUTPUT"
+          echo "!" >> "$OUTPUT"
+
+          COMPONENTS=(
+              "fanboy_agegate_general_block.txt"
+              "fanboy_agegate_general_hide.txt"
+              "fanboy_agegate_thirdparty.txt"
+              "fanboy_agegate_specific_hide.txt"
+              "fanboy_agegate_specific_uBO.txt"
+              "fanboy_agegate_allowlist.txt"
+          )
+
+          for comp in "${COMPONENTS[@]}"; do
+              curl -s "$BASE_URL/$comp" >> "$OUTPUT"
+              echo -e "\n" >> "$OUTPUT"
+          done
+
+      - name: Commit and push changes
+        run: |
+          git config --local user.name "github-actions[bot]"
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git add fanboy-agegate-custom.txt
+          
+          # Only commit if the newly downloaded rules are different from the existing file
+          git diff --quiet && git diff --staged --quiet || git commit -m "Automated update of Agegate list"
+          git push
