@@ -44,8 +44,9 @@ jobs:
           ANTIFONTS_URL="https://raw.githubusercontent.com/easylist/easylist/master/fanboy-addon/fanboy_antifonts.txt"
           OUTPUT_FONTS="fanboy-antifonts-custom.txt"
 
-          # 1. Download the upstream list
+          # 1. Download the upstream list and change it's title
           curl -s "$ANTIFONTS_URL" > "$OUTPUT_FONTS"
+          sed -i "s/! Title: Fanboy's Anti-thirdparty Fonts/! Title: Fanboy's Anti-thirdparty Fonts (Automated Build)/" "$OUTPUT_FONTS"
 
           # 2. Append your custom overrides
           echo -e "\n! --- Personal Overrides ---" >> "$OUTPUT_FONTS"
