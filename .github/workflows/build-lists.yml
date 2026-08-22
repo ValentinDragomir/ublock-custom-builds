@@ -1,5 +1,6 @@
 name: Build Custom Blocklists
 
+# Run automatically every day at 02:00 UTC, and allow manual triggers
 on:
   schedule:
     - cron: '0 2 * * *'
@@ -48,7 +49,7 @@ jobs:
           curl -s "$ANTIFONTS_URL" > "$OUTPUT_FONTS"
           sed -i "s/! Title: Fanboy's Anti-thirdparty Fonts/! Title: Fanboy's Anti-thirdparty Fonts (Automated Build)/" "$OUTPUT_FONTS"
 
-          # 2. Append your custom overrides
+          # 2. Append custom overrides
           echo -e "\n! --- Personal Overrides ---" >> "$OUTPUT_FONTS"
           
           # Using a heredoc (EOF) makes it easy to paste multiple lines of rules safely
@@ -63,6 +64,7 @@ jobs:
           
           # Stage both files for commit
           git add fanboy-agegate-custom.txt fanboy-antifonts-custom.txt
-          
+
+          # Only commit if the newly downloaded rules are different from the existing file
           git diff --quiet && git diff --staged --quiet || git commit -m "Automated update of custom lists"
           git push
