@@ -1,6 +1,6 @@
 [Adblock Plus 2.0]
 ! Title: Fanboy's Agegate List (Automated Build)
-! Last modified: 02 Sep 2026 06:47 UTC
+! Last modified: 03 Sep 2026 06:49 UTC
 !
 ! fanboy_agegate_general_block.txt
 /age-gate-public.js
@@ -68,6 +68,7 @@ dads-banging-teens.com,home-xxx-videos.com,mature-chicks.com,pornbeauties.net,xn
 absoluporn.com,bbcpie.com,cum4k.com,lubed.com,pornpros.com,spyfam.com###disclaimer
 woodmancastingx.com###disclaimerAjax
 woodmancastingx.com###disclaimerAjaxBackground
+amateurtvx.com,milftvx.com,sextvx.com,teentvx.com,titstvx.com###disclaimer_background
 pornogratisdiario.com,videospornogratisx.net###html_edad
 bdsmsexcontact.nl,extreem.nl,gayplaats.nl,hete-profielen.nl,klapjesflirt.nl,maturewereld.nl,nieuweliefdes.nl,onenight-stand.be,sexdateafspraakje24.nl,sexklik.nl,xdirty.nl,xshemale.nl,zoekcougars.nl###importantnotification
 vssm.eu###jcdisclaimer
@@ -399,6 +400,9 @@ beacons.ai##body,html:style(overflow: auto !important; position: initial !import
 ! royalunibrew.dk
 royalunibrew.dk##body,html:style(overflow: auto !important; position: initial !important;)
 royalunibrew.dk##div[class^="age-gate_component_"]
+! sextvx.com
+amateurtvx.com,milftvx.com,sextvx.com,teentvx.com,titstvx.com###ageVerificationModal
+amateurtvx.com,milftvx.com,sextvx.com,teentvx.com,titstvx.com##body,html:style(overflow: auto !important; position: initial !important;)
 
 
 ! fanboy_agegate_allowlist.txt
