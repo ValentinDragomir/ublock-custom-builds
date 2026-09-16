@@ -1,6 +1,6 @@
 [Adblock Plus 2.0]
 ! Title: Fanboy's Agegate List (Automated Build)
-! Last modified: 15 Sep 2026 07:09 UTC
+! Last modified: 16 Sep 2026 07:11 UTC
 !
 ! fanboy_agegate_general_block.txt
 /age-gate-public.js
@@ -210,6 +210,7 @@ loverfans.com,nigged.com,pepeporn.com,pornermates.com##+js(set-cookie, mayor_eda
 fakings.com##+js(set-cookie, mayor_edad, 1, , reload, 1)
 buktube.com,fullxh.com,megaxh.com,xhaccess.com,xhamster.com,xhamster.desi,xhamster2.com,xhamster3.com,xhbig.com,xhbranch5.com,xhchannel.com,xhmoon5.com,xhofficial.com,xhopen.com,xhspot.com,xhtotal.com,xhwebsite5.com##+js(set-cookie, parental-control, yes, , reload, 1)
 redtube.com,redtube.com.br##+js(set-cookie, showAgeDisclaimer, 1)
+ixxx.com##+js(set-cookie, splashPageAccepted, 1)
 tube8.com,tube8.es,tube8.fr##+js(set-cookie, t8disclaimer, 1)
 tsmodelstube.com##+js(set-cookie, warning, 1, , reload, 1)
 reddxxx.com##+js(set-local-storage-item, ageConsent, true)
