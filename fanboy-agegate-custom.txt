@@ -1,6 +1,6 @@
 [Adblock Plus 2.0]
 ! Title: Fanboy's Agegate List (Automated Build)
-! Last modified: 04 Oct 2026 07:45 UTC
+! Last modified: 05 Oct 2026 08:17 UTC
 !
 ! fanboy_agegate_general_block.txt
 /age-gate-public.js
