@@ -23,7 +23,6 @@ jobs:
 
           echo "[Adblock Plus 2.0]" > "$OUTPUT"
           echo "! Title: Fanboy's Agegate List (Automated Build)" >> "$OUTPUT"
-          echo "! Last modified: $(date -u +'%d %b %Y %H:%M %Z')" >> "$OUTPUT"
           echo "!" >> "$OUTPUT"
 
           COMPONENTS=(
@@ -37,7 +36,7 @@ jobs:
 
           for comp in "${COMPONENTS[@]}"; do
               curl -s "$BASE_URL/$comp" >> "$OUTPUT"
-              echo -e "\n" >> "$OUTPUT"
+              echo "" >> "$OUTPUT"
           done
 
       - name: Build Antifonts List with Custom Rules
