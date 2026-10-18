@@ -1,6 +1,5 @@
 [Adblock Plus 2.0]
 ! Title: Fanboy's Agegate List (Automated Build)
-! Last modified: 18 Oct 2026 06:56 UTC
 !
 ! fanboy_agegate_general_block.txt
 /age-gate-public.js
@@ -26,7 +25,6 @@
 /plugins/age-verification-popup-for-woocommerce/*
 /plugins/wps-disclaimer/public/assets/js/disclaimer.js
 
-
 ! fanboy_agegate_general_hide.txt
 ###agp__noPeekScreen
 ###city-hive-sites-age-check
@@ -37,7 +35,6 @@
 ##.ekm-age-verification
 ##.show.age-check-wrapper
 
-
 ! fanboy_agegate_thirdparty.txt
 ||agechecker.net^$third-party
 ||agego.com^$third-party
@@ -47,7 +44,6 @@
 ||static.elfsight.com/apps/age-verification/
 ||support.xxx/age_check.js
 ||zooomyapps.com/age/ZooomyAgeVerify.js
-
 
 ! fanboy_agegate_specific_hide.txt
 !
@@ -183,7 +179,6 @@ shoptheking.us##.popup-wrap
 vapetyson.com##.section-pd-age-gate
 relxnow.com##age-modal
 hypnoticherb.com##mkp-age-verification-popup
-
 
 ! fanboy_agegate_specific_uBO.txt
 !
@@ -405,8 +400,6 @@ royalunibrew.dk##div[class^="age-gate_component_"]
 amateurtvx.com,milftvx.com,sextvx.com,teentvx.com,titstvx.com###ageVerificationModal
 amateurtvx.com,milftvx.com,sextvx.com,teentvx.com,titstvx.com##body,html:style(overflow: auto !important; position: initial !important;)
 
-
 ! fanboy_agegate_allowlist.txt
 lighterusa.com#@##shopify-section-age-gate
-
 
